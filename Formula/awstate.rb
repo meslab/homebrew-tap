@@ -10,6 +10,12 @@ class Awstate < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/meslab/homebrew-tap/releases/download/awstate-0.1.3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "70b3eb6d871e0f9e5e5d80e3bba57c4e9e224ecbd6292713f6aa3d3a6313575d"
+    sha256 cellar: :any,                 x86_64_linux: "a2beba9a73d9d74d83acecb813b3bc81970ed80a59a9d3c4072fc8dd9e621c55"
+  end
+
   depends_on "rust" => :build
 
   def install
