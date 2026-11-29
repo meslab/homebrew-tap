@@ -1,19 +1,13 @@
 class Awstate < Formula
-  desc "Snapshot AWS RDS, ElastiCache, ASG, ECS, ALB and CloudFront state"
+  desc "Snapshot AWS RDS, ElastiCache, ASG, ECS, ALB, CloudFront and WAF state"
   homepage "https://github.com/meslab/awstate"
-  url "https://github.com/meslab/awstate/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "5a6e551906e5506fbe4eaacc25991e9256fe3bd13a581c6ec3e52d46b97013e5"
+  url "https://github.com/meslab/awstate/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "98e971cd23652138c8f0fcad959c9ad64df1134319007ec705450c89c9c897cf"
   license "MIT"
 
   livecheck do
     url :stable
     strategy :github_latest
-  end
-
-  bottle do
-    root_url "https://github.com/meslab/homebrew-tap/releases/download/awstate-0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "573feecb5519a3f112bd65e38f023302dfadaa650e08f4855fe050244b86b543"
-    sha256 cellar: :any,                 x86_64_linux: "1120684ddd9242415d162bf552913ba06b0a0792dd25e4cd4ca16ef9cdd0dde8"
   end
 
   depends_on "rust" => :build
