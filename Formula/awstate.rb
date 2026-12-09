@@ -12,8 +12,9 @@ class Awstate < Formula
 
   bottle do
     root_url "https://github.com/meslab/homebrew-tap/releases/download/awstate-0.1.5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "eea7ded1ddc8565712ff3404bffbd6dce3a7b2ff5af82d7cc6751f653401c5a7"
-    sha256 cellar: :any,                 x86_64_linux: "0c19c785b21edff1e11e15a7da9e58791b2b23d24a4465bbc33f60425914c3d7"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "823a71330af0e29960c1ddb2e5d49237852f602fd6456c2153d83cb73aa55178"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "eea7ded1ddc8565712ff3404bffbd6dce3a7b2ff5af82d7cc6751f653401c5a7"
+    sha256 cellar: :any,                 x86_64_linux:      "0c19c785b21edff1e11e15a7da9e58791b2b23d24a4465bbc33f60425914c3d7"
   end
 
   depends_on "rust" => :build
