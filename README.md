@@ -34,6 +34,10 @@ cask "meslab/tap/<cask>", trusted: true
 - [`pzpass`](https://github.com/pzpass/pzpass): password generator and
   encrypted password vault, built from source with Zig; installs `pzp`.
 
+- [`atlassian-mcp`](https://github.com/meslab/atlassian-mcp): local MCP server
+  for Jira and Confluence Cloud that calls the Atlassian REST APIs with a
+  locally stored API token.
+
 ## Documentation
 
 `brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
