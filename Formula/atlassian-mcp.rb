@@ -10,6 +10,12 @@ class AtlassianMcp < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/meslab/homebrew-tap/releases/download/atlassian-mcp-0.0.4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "84a331aa25c2494726676ef70a3b850ab823d60501cec6410177c4041c7b9b89"
+    sha256 cellar: :any,                 x86_64_linux: "a5cb4785729200e7cddac44c2ea2ccedf92a9ba6e661796fe1fa4e788a2b34cb"
+  end
+
   depends_on "rust" => :build
 
   def install
