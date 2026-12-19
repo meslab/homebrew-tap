@@ -38,6 +38,9 @@ cask "meslab/tap/<cask>", trusted: true
   for Jira and Confluence Cloud that calls the Atlassian REST APIs with a
   locally stored API token.
 
+- [`squitterator`](https://github.com/meslab/squitterator): ADS-B and Mode S
+  decoder with a live terminal aircraft table, built from source with Rust.
+
 ## Documentation
 
 `brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
