@@ -10,6 +10,12 @@ class Squitterator < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/meslab/homebrew-tap/releases/download/squitterator-0.3.6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "420d34501a26e0d16be6bd79a8a8018257866df119d9e1a9f7eef95bd6edfd78"
+    sha256 cellar: :any,                 x86_64_linux: "1c2fa61bf9a6fc58c86e3459ad4941a341e1d787d7b65b0eb47d0ecd9c2f343e"
+  end
+
   depends_on "rust" => :build
 
   def install
